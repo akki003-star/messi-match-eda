@@ -1,0 +1,198 @@
+Match_ID,Match_Date,Player,Club,Opponent,Competition,Season,Minutes_Played,Goals,Assists,Shots,Shots_On_Target,Pass_Accuracy_%,Match_Rating,Result
+MS073,2023-04-17,Lionel Messi,Barcelona,Manchester City,La Liga,2019/20,15.0,2.0,0.0,3,2,95.4,,Win
+MS031,2018-08-16,Lionel Messi,Barcelona,Valencia,La Liga,2018/19,45.0,0.0,2.0,5,3,82.5,9.2,Loss
+MS189,2023-12-08,Lionel Messi,Barcelona,Valencia,Mls,2024,45.0,1.0,1.0,3,1,90.2,8.7,Draw
+MS078,2019-07-22,Lionel Messi,Barcelona,Manchester City,La Liga,2020/21,60.0,1.0,2.0,2,1,97.2,7.0,Loss
+MS015,2018-04-23,Lionel Messi,Paris Saint-Germain,Valencia,La Liga,2024,15.0,0.0,3.0,4,4,93.0,9.7,Win
+MS120,2020-06-16,Lionel Messi,Barcelona,La Galaxy,Mls,2024,,1.0,2.0,7,7,76.9,8.5,
+MS098,2023-12-28,Lionel Messi,Paris Saint-Germain,Orlando City,International Friendly,2022/23,75.0,0.0,2.0,4,0,97.7,9.9,Draw
+MS020,2024-09-04,Lionel Messi,Barcelona,Juventus,Ligue 1,2021/22,15.0,0.0,1.0,8,2,95.3,0.0,Draw
+MS013,2020-02-26,Lionel Messi,Inter Miami,Sevilla,World Cup,2021/22,,3.0,1.0,8,8,85.4,7.8,Draw
+MS175,2024-10-17,Lionel Messi,Barcelona,Chelsea,La Liga,2021/22,30.0,0.0,3.0,4,1,76.3,7.0,Loss
+MS186,2019-05-15,Lionel Messi,paris saint-germain,Bayern Munich,La Liga,2021/22,30.0,2.0,0.0,3,3,84.5,7.2,Win
+MS076,2024-02-28,Lionel Messi,Barcelona,Sevilla,Uefa Champions League,2021/22,60.0,1.0,3.0,3,3,72.8,8.8,Win
+MS047,2023-05-09,Lionel Messi,Barcelona,Real Madrid,World Cup,2021/22,60.0,0.0,2.0,0,0,86.3,9.4,Win
+MS082,2024-01-30,Lionel Messi,Inter Miami,Bayern Munich,International Friendly,2021/22,75.0,2.0,2.0,2,2,74.4,9.0,Draw
+MS059,2023-09-30,Lionel Messi,Barcelona,Atletico  Madrid,Ligue 1,2023,75.0,0.0,3.0,6,4,86.3,,Draw
+MS143,,Lionel Messi,Inter Miami,Sevilla,Uefa Champions League,2022/23,45.0,2.0,0.0,2,2,95.1,6.2,Win
+MS158,2022-04-29,Lionel Messi,Barcelona,Real Madrid,La Liga,2024,90.0,1.0,2.0,7,4,85.4,8.2,Loss
+MS025,2021-07-17,Lionel Messi,Barcelona,Juventus,International Friendly,2021/22,75.0,1.0,2.0,0,0,82.6,9.1,Win
+,2019-05-01,Lionel Messi,Barcelona,Juventus,Ligue 1,2022/23,75.0,1.0,2.0,6,2,83.5,6.4,Loss
+MS141,2020-03-10,Lionel Messi,paris saint-germain,Valencia,La Liga,2019/20,90.0,3.0,1.0,4,3,,7.2,Draw
+MS176,2021-11-07,Lionel Messi,Inter Miami,Real Madrid,La Liga,2018/19,60.0,0.0,2.0,0,0,91.0,9.8,Win
+MS053,2023-11-20,Lionel Messi,Paris Saint-Germain,Valencia,World Cup,2020/21,,1.0,2.0,6,4,74.9,7.8,Loss
+MS164,2024-07-08,Messi,Barcelona,Bayern Munich,Ligue 1,2021/22,60.0,0.0,3.0,3,2,97.0,9.4,Draw
+MS118,2020-12-12,Lionel Messi,Barcelona,Sevilla,Mls,2023,60.0,3.0,2.0,5,3,93.5,6.7,Win
+MS133,2019-05-22,Lionel Messi,Barcelona,Bayern Munich,World Cup,2019/20,90.0,1.0,1.0,5,5,75.5,7.9,Win
+MS102,2021-06-04,Lionel Messi,Barcelona,Bayern Munich,Champions League,2019/20,15.0,0.0,0.0,7,3,,6.4,Loss
+MS059,2023-09-30,Lionel Messi,Barcelona,Bayern Munich,Ligue 1,2023,75.0,0.0,3.0,6,4,86.3,8.5,Draw
+MS155,2022-06-20,Lionel Messi,Paris Saint-Germain,La Galaxy,La Liga,2020/21,,0.0,3.0,1,0,92.9,8.9,Win
+MS052,2022-12-13,Lionel Messi,Barcelona,La Galaxy,Champions League,2024,60.0,2.0,0.0,7,3,,9.6,Draw
+MS083,2020-07-19,Lionel Messi,Barcelona,Sevilla,Mls,2018/19,15.0,0.0,2.0,5,1,88.5,7.4,Draw
+MS132,2024-02-15,Lionel Messi,Barcelona,Unknown,Champions League,2024,75.0,1.0,1.0,1,1,71.2,7.3,Win
+MS019,,Lionel Messi,Paris Saint-Germain,La Galaxy,Uefa Champions League,2024,45.0,0.0,0.0,3,3,82.3,9.6,Win
+MS168,2022-04-16,Lionel Messi,Barcelona,Valencia,Champions League,2021/22,45.0,2.0,2.0,8,8,78.8,7.0,Draw
+MS108,2019-10-12,Lionel Messi,Inter Miami,La Galaxy,World Cup,2019/20,75.0,1.0,0.0,1,1,93.3,6.6,Draw
+MS142,2021-01-09,Lionel Messi,paris saint-germain,Valencia,Unknown,2023,90.0,0.0,1.0,4,2,72.3,8.9,Win
+MS103,2022-07-24,Lionel Messi,Inter Miami,Bayern Munich,International Friendly,2024,30.0,0.0,2.0,6,2,90.4,6.3,Draw
+MS009,,Lionel Messi,Inter Miami,Bayern Munich,International Friendly,2021/22,15.0,1.0,0.0,4,4,87.8,7.0,Draw
+ MS050 ,2022-01-08,Lionel Messi,Barcelona,Bayern Munich,Mls,2018/19,15.0,3.0,0.0,3,3,83.9,8.5,Loss
+MS021,2022-10-16,Messi,Inter Miami,Juventus,Uefa Champions League,2020/21,30.0,1.0,3.0,8,4,84.1,7.5,Win
+MS106,2022-07-17,Lionel Messi,Barcelona,Orlando City,Champions League,2021/22,,2.0,3.0,2,2,73.9,7.4,Win
+MS048,2018-04-19,Lionel Messi,Barcelona,Real Madrid,International Friendly,2023,15.0,0.0,1.0,2,1,75.2,7.3,Win
+MS011,2023-02-25,Lionel Messi,Barcelona,Manchester City,Champions League,2020/21,75.0,1.0,0.0,3,3,71.5,9.3,Win
+MS173,2023-12-10,Lionel Messi,paris saint-germain,Juventus,La Liga,2020/21,75.0,1.0,1.0,8,4,94.7,8.1,Loss
+MS045,2020-10-18,Lionel Messi,Paris Saint-Germain,La Galaxy,Ligue 1,2020/21,60.0,0.0,2.0,4,4,80.9,7.8,Draw
+MS129,2018-12-14,Lionel Messi,Barcelona,Orlando City,Ligue 1,2018/19,75.0,1.0,3.0,6,4,74.6,8.2,Draw
+MS167,2023-09-04,Lionel Messi,Barcelona,Atletico Madrid,Mls,2020/21,45.0,1.0,3.0,5,5,92.6,7.3,Loss
+MS029,2020-01-24,Lionel Messi,Barcelona,Sevilla,Champions League,2019/20,45.0,1.0,1.0,4,1,94.0,7.2,Win
+MS070,2021-08-19,Lionel Messi,Barcelona,Valencia,Champions League,2020/21,,1.0,3.0,5,3,71.0,6.7,Loss
+MS181,2023-08-05,Lionel Messi,Barcelona,Manchester City,Mls,2021/22,90.0,2.0,3.0,7,4,74.5,6.3,
+MS114,2021-06-17,Lionel Messi,Barcelona,Real Madrid,Uefa Champions League,2019/20,60.0,2.0,1.0,3,2,95.0,,Win
+MS109,2021-01-02,Lionel Messi,Paris Saint-Germain,Atletico Madrid,Mls,2024,30.0,1.0,3.0,2,1,78.7,8.4,Draw
+MS190,2019-11-19,Lionel Messi,Barcelona,La Galaxy,Champions League,2022/23,90.0,1.0,2.0,5,4,80.6,6.5,Loss
+MS065,2023-04-10,Lionel Messi,Barcelona,Bayern Munich,Ligue 1,2021/22,45.0,1.0,1.0,3,1,86.9,8.5,Loss
+MS018,2024-01-15,Lionel Messi,Inter Miami,Bayern Munich,Unknown,2018/19,45.0,2.0,1.0,7,2,89.1,7.2,Draw
+MS074,2021-08-11,Lionel Messi,Inter Miami,Orlando City,La Liga,2018/19,60.0,1.0,1.0,5,1,93.8,9.4,Loss
+MS160,2019-01-10,Messi,paris saint-germain,Bayern Munich,Champions League,2021/22,90.0,2.0,2.0,4,2,85.1,,Win
+MS075,2018-09-30,Lionel Messi,Inter Miami,Valencia,Mls,2019/20,45.0,1.0,3.0,5,5,92.6,8.6,Draw
+MS153,2018-01-18,Lionel Messi,Barcelona,Juventus,Uefa Champions League,2023,,1.0,2.0,3,1,,9.1,Draw
+MS122,2021-11-19,Lionel Messi,Inter Miami,Sevilla,Uefa Champions League,2018/19,45.0,0.0,1.0,4,1,,6.1,Loss
+MS056,2018-05-13,Lionel Messi,Barcelona,Unknown,La Liga,2021/22,90.0,0.0,2.0,7,3,,9.6,Draw
+MS187,2024-01-02,Lionel Messi,paris saint-germain,Valencia,La Liga,2021/22,90.0,0.0,0.0,0,0,82.3,8.6,Win
+MS004,2022-08-11,Lionel Messi,Inter Miami,Manchester City,La Liga,2021/22,45.0,0.0,0.0,0,0,76.7,8.2,Draw
+MS170,2024-01-27,Leo Messi,Paris Saint-Germain,Bayern Munich,La Liga,2020/21,90.0,1.0,0.0,6,5,90.3,6.8,Win
+MS077,2022-06-19,Lionel Messi,Barcelona,Atletico Madrid,La Liga,2019/20,90.0,0.0,1.0,4,4,70.5,7.6,Win
+MS138,2024-01-22,Lionel Messi,Paris Saint-Germain,Atletico Madrid,Uefa Champions League,2021/22,15.0,0.0,0.0,1,1,81.0,7.6,Draw
+MS088,2021-08-06,Lionel Messi,Paris Saint-Germain,Manchester City,Unknown,2021/22,90.0,1.0,0.0,4,1,86.1,7.8,Draw
+MS068,2020-06-10,Messi,Inter Miami,Unknown,La Liga,2024,75.0,0.0,3.0,3,2,,8.7,Win
+MS128,2022-01-02,Lionel Messi,paris saint-germain,Bayern Munich,World Cup,2019/20,75.0,0.0,3.0,4,0,78.4,7.9,Win
+MS046,2019-10-25,Lionel Messi,Barcelona,Atletico Madrid,La Liga,2020/21,15.0,3.0,0.0,3,3,79.9,7.3,Draw
+MS060,2018-08-14,Lionel Messi,Barcelona,La Galaxy,Ligue 1,2018/19,,1.0,0.0,2,1,75.7,9.2,Loss
+MS182,2019-10-22,Lionel Messi,Barcelona,Chelsea,Ligue 1,2024,75.0,1.0,1.0,6,6,71.0,8.7,Win
+MS116,2021-02-28,Lionel Messi,Barcelona,Chelsea,Mls,2024,60.0,1.0,0.0,2,1,74.0,9.8,Draw
+MS064,2023-05-10,Lionel Messi,Barcelona,Juventus,Ligue 1,2023,75.0,0.0,3.0,1,1,96.2,7.3,Draw
+MS054,2020-12-21,Lionel Messi,Barcelona,Juventus,International Friendly,2024,90.0,0.0,0.0,7,2,81.4,,Win
+MS135,2023-04-01,Lionel Messi,Barcelona,Juventus,International Friendly,2024,45.0,0.0,0.0,7,4,95.7,9.0,Win
+MS179,2022-03-28,Lionel Messi,Barcelona,Atletico Madrid,Ligue 1,2023,60.0,0.0,2.0,7,7,74.4,8.0,Draw
+MS125,2020-03-11,,Barcelona,Sevilla,Mls,2024,-5.0,1.0,0.0,8,8,84.3,8.0,Win
+MS178,2024-04-13,Lionel Messi,Barcelona,Atletico Madrid,La Liga,2024,75.0,1.0,0.0,5,3,74.8,0.0,Loss
+MS113,2018-03-20,Lionel Messi,Paris Saint-Germain,Sevilla,Ligue 1,2020/21,75.0,-1.0,1.0,1,1,83.8,7.1,Loss
+MS087,2023-09-30,Lionel Messi,Barcelona,Manchester City,Champions League,2019/20,90.0,2.0,3.0,6,2,71.6,8.7,
+MS062,2023-12-16,Lionel Messi,Barcelona,Valencia,La Liga,2018/19,15.0,0.0,2.0,6,2,87.2,9.1,Win
+MS085,2022-04-07,Lionel Messi,Inter Miami,Chelsea,Ligue 1,2021/22,45.0,2.0,0.0,2,2,77.0,8.6,Win
+MS110,2023-08-04,Lionel Messi,Inter Miami,Chelsea,Champions League,2023,75.0,2.0,1.0,6,6,91.9,8.3,Draw
+MS121,2022-05-08,Lionel Messi,Barcelona,Manchester City,La Liga,2019/20,60.0,1.0,1.0,1,1,71.6,9.2,Draw
+MS171,2019-06-04,Lionel Messi,paris saint-germain,Unknown,Mls,2019/20,30.0,0.0,0.0,5,1,96.5,,Win
+MS111,2022-09-05,Lionel Messi,paris saint-germain,Real Madrid,La Liga,2019/20,75.0,1.0,1.0,7,1,80.2,8.2,Loss
+MS003,,Lionel Messi,Barcelona,Chelsea,La Liga,2022/23,60.0,1.0,1.0,1,1,92.8,9.7,Win
+MS152,2024-10-16,Lionel Messi,Barcelona,Unknown,La Liga,2024,45.0,2.0,2.0,2,2,97.7,8.7,Draw
+MS100,2020-06-18,Lionel Messi,Barcelona,Chelsea,World Cup,2021/22,75.0,1.0,0.0,4,3,85.8,8.7,Win
+MS127,2019-12-23,Lionel Messi,Barcelona,Juventus,La Liga,2019/20,60.0,0.0,1.0,1,1,93.0,9.4,Win
+MS001,2019-12-27,Lionel Messi,Barcelona,Valencia,Ligue 1,2021/22,90.0,1.0,2.0,3,2,96.4,9.8,Win
+MS184,2022-05-23,Lionel Messi,Barcelona,Valencia,International Friendly,2019/20,120.0,0.0,2.0,1,1,81.9,9.0,Loss
+MS131,2023-02-04,Lionel Messi,Barcelona,Real Madrid,Ligue 1,2021/22,90.0,1.0,1.0,4,1,93.6,9.1,Win
+MS010,2024-06-17,Lionel Messi,Barcelona,Juventus,International Friendly,2024,90.0,0.0,1.0,4,4,81.4,8.5,Win
+MS017,2022-07-20,Lionel Messi,Inter Miami,Manchester City,La Liga,2024,90.0,2.0,0.0,8,4,79.1,6.5,
+MS123,2023-03-04,Lionel Messi,Barcelona,Real Madrid,La Liga,2023,75.0,1.0,2.0,6,1,89.4,8.8,Win
+MS008,2020-01-21,Lionel Messi,Barcelona,Atletico Madrid,Champions League,2018/19,75.0,0.0,2.0,4,2,92.7,6.2,Loss
+MS006,2019-01-12,Lionel Messi,Barcelona,Real Madrid,La Liga,2024,45.0,0.0,0.0,4,3,90.9,7.9,Win
+MS169,2022-08-27,Lionel Messi,Barcelona,La Galaxy,Mls,2024,45.0,1.0,1.0,1,1,92.6,6.9,Loss
+MS149,2020-06-22,Lionel Messi,Barcelona,Bayern Munich,Champions League,2024,,0.0,0.0,1,0,76.5,9.5,Draw
+MS001,2021-11-04,Lionel Messi,paris saint-germain,Atletico  Madrid,World Cup,2021/22,90.0,2.0,0.0,2,2,89.3,6.9,Draw
+,2020-09-26,Lionel Messi,Inter Miami,Unknown,Ligue 1,2022/23,15.0,0.0,1.0,6,4,83.6,,Loss
+MS090,2021-03-16,Lionel Messi,Inter Miami,Valencia,La Liga,2024,75.0,0.0,2.0,5,4,88.6,7.2,Draw
+MS055,2020-05-16,Lionel Messi,Barcelona,Bayern Munich,La Liga,2022/23,90.0,1.0,2.0,1,1,84.3,8.8,Draw
+MS089,2019-08-29,Lionel Messi,Barcelona,Chelsea,Champions League,2018/19,45.0,1.0,3.0,5,2,91.7,7.7,Win
+MS097,2022-08-16,Lionel Messi,Barcelona,Juventus,Champions League,2021/22,45.0,1.0,2.0,4,1,81.9,9.5,Loss
+MS146,2018-08-26,Lionel Messi,Paris Saint-Germain,Orlando City,Champions League,2021/22,30.0,0.0,1.0,7,2,88.1,8.8,Win
+MS112,2024-07-18,Lionel Messi,Barcelona,Valencia,Uefa Champions League,2021/22,45.0,2.0,3.0,6,3,91.2,7.7,Draw
+MS136,2023-06-25,Lionel Messi,Barcelona,Juventus,World Cup,2022/23,15.0,0.0,2.0,8,1,83.0,6.1,Win
+ MS050 ,2023-06-28,Lionel Messi,Inter Miami,Bayern Munich,International Friendly,2020/21,75.0,0.0,3.0,5,5,75.0,8.3,Win
+MS159,2021-06-09,Lionel Messi,Barcelona,Sevilla,Unknown,2019/20,90.0,0.0,1.0,8,7,89.1,9.8,Loss
+MS139,2020-01-01,Lionel Messi,Barcelona,Bayern Munich,Uefa Champions League,2022/23,90.0,1.0,3.0,6,4,82.0,6.7,Loss
+MS035,2019-02-03,Lionel Messi,Inter Miami,Manchester City,World Cup,2024,15.0,2.0,3.0,8,2,,7.9,Win
+MS096,2024-08-13,Lionel Messi,Barcelona,Chelsea,Mls,2020/21,60.0,2.0,1.0,3,2,,8.8,Win
+MS120,2020-06-16,Lionel Messi,Barcelona,La Galaxy,Mls,2024,90.0,1.0,2.0,7,7,76.9,8.5,Draw
+,2022-08-24,Lionel Messi,Paris Saint-Germain,La Galaxy,Mls,2024,75.0,2.0,2.0,2,2,87.7,6.9,
+MS034,2019-07-30,Lionel Messi,Inter Miami,Bayern Munich,Ligue 1,2022/23,45.0,1.0,0.0,4,3,,6.0,Loss
+MS147,2020-09-27,Lionel Messi,Barcelona,Unknown,Mls,2024,15.0,-1.0,0.0,6,5,94.2,7.2,Loss
+MS086,2018-12-30,Lionel Messi,Barcelona,Orlando City,Champions League,2024,45.0,0.0,3.0,6,6,76.5,6.8,Draw
+MS051,2018-12-14,Lionel Messi,Paris Saint-Germain,Valencia,La Liga,2024,,0.0,1.0,1,1,93.7,7.9,Win
+MS147,2020-09-27,Lionel Messi,Barcelona,Orlando City,Mls,2024,15.0,0.0,0.0,6,5,94.2,,Loss
+MS094,2021-08-06,Lionel Messi,Barcelona,Manchester City,La Liga,2018/19,90.0,1.0,2.0,6,4,84.1,6.0,Loss
+MS005,2023-11-29,Lionel Messi,Barcelona,Atletico Madrid,Ligue 1,2019/20,90.0,3.0,1.0,3,3,88.4,9.7,Loss
+MS039,2019-10-02,Lionel Messi,Barcelona,Valencia,World Cup,2021/22,45.0,2.0,3.0,8,2,75.6,6.5,Win
+MS043,2019-11-12,Lionel Messi,Barcelona,Bayern Munich,Champions League,2019/20,30.0,0.0,0.0,6,4,96.3,7.9,Win
+MS030,2018-12-25,Lionel Messi,Paris Saint-Germain,Bayern Munich,International Friendly,2022/23,45.0,2.0,0.0,4,2,89.9,7.1,Win
+MS107,2020-12-21,Lionel Messi,Barcelona,Real Madrid,World Cup,2022/23,60.0,0.0,0.0,8,2,78.3,8.7,Loss
+MS024,2020-08-29,Lionel Messi,Inter Miami,Manchester City,International Friendly,2021/22,45.0,0.0,1.0,8,4,81.3,9.6,
+MS166,2019-11-27,Lionel Messi,Paris Saint-Germain,Sevilla,La Liga,2022/23,15.0,2.0,0.0,4,4,,7.1,Loss
+MS177,2018-03-01,Leo Messi,Inter Miami,Atletico Madrid,International Friendly,2021/22,75.0,0.0,2.0,3,3,90.1,9.2,Loss
+MS165,2024-08-16,Lionel Messi,Paris Saint-Germain,Juventus,La Liga,2024,15.0,0.0,2.0,8,5,87.7,8.6,Win
+MS038,2024-04-24,Lionel Messi,Paris Saint-Germain,Sevilla,Champions League,2024,45.0,1.0,1.0,6,5,78.9,7.3,Draw
+MS027,2024-07-20,Lionel Messi,Inter Miami,Atletico Madrid,Uefa Champions League,2019/20,,1.0,3.0,7,3,,7.5,Loss
+MS009,2019-01-16,Lionel Messi,Inter Miami,Bayern Munich,International Friendly,2021/22,15.0,1.0,0.0,4,4,87.8,7.0,
+MS002,2020-10-30,Lionel Messi,paris saint-germain,Chelsea,Uefa Champions League,2022/23,15.0,2.0,1.0,5,2,74.2,8.8,Draw
+MS012,2024-03-26,Lionel Messi,Barcelona,Unknown,Champions League,2020/21,60.0,0.0,2.0,5,3,86.6,8.1,Win
+MS101,2021-07-05,Lionel Messi,Barcelona,Chelsea,Uefa Champions League,2023,75.0,0.0,2.0,3,2,90.0,,Loss
+MS163,2022-09-06,Lionel Messi,Barcelona,La Galaxy,Champions League,2024,30.0,2.0,2.0,2,2,88.1,8.1,Loss
+MS137,2018-09-25,Lionel Messi,Barcelona,Sevilla,Uefa Champions League,2018/19,75.0,3.0,1.0,3,3,80.6,9.4,Loss
+MS145,2018-03-07,Lionel Messi,Barcelona,Juventus,Champions League,2019/20,45.0,1.0,3.0,8,1,72.7,6.4,Draw
+MS069,2020-01-10,Lionel Messi,Barcelona,Manchester City,Ligue 1,2018/19,30.0,0.0,1.0,8,6,86.2,8.5,Draw
+MS157,2021-02-16,Lionel Messi,Barcelona,Bayern Munich,International Friendly,2022/23,90.0,1.0,3.0,1,1,91.2,6.5,Draw
+MS185,2021-12-28,Lionel Messi,Barcelona,Orlando City,World Cup,2021/22,90.0,1.0,2.0,8,3,95.5,8.5,Win
+MS072,,Lionel Messi,Barcelona,Manchester City,Champions League,2019/20,90.0,1.0,0.0,2,1,,9.0,Loss
+MS044,2023-04-05,Lionel Messi,paris saint-germain,Manchester City,Ligue 1,2023,90.0,-1.0,3.0,6,3,72.5,6.4,Loss
+MS063,2024-11-06,Lionel Messi,paris saint-germain,Atletico Madrid,Ligue 1,2024,90.0,1.0,1.0,6,1,77.2,6.5,Win
+ms025,2020-06-09,Lionel Messi,Barcelona,Sevilla,World Cup,2018/19,60.0,0.0,0.0,6,3,,8.6,Win
+MS067,2020-06-13,Lionel Messi,Paris Saint-Germain,La Galaxy,International Friendly,2020/21,,0.0,1.0,4,2,85.4,9.8,Win
+MS071,2018-07-08,Lionel Messi,Barcelona,Orlando City,International Friendly,2023,30.0,2.0,2.0,2,2,77.8,6.1,Loss
+MS081,2018-02-09,Lionel Messi,Barcelona,Valencia,La Liga,2022/23,75.0,0.0,3.0,8,4,78.8,7.4,Loss
+MS079,2021-05-18,Lionel Messi,paris saint-germain,Valencia,La Liga,2024,15.0,1.0,2.0,8,5,88.3,7.7,Win
+MS161,2021-11-30,Lionel Messi,Barcelona,Orlando City,Unknown,2019/20,15.0,0.0,1.0,4,2,87.0,6.3,Win
+MS143,2020-12-27,Messi,Inter Miami,Sevilla,Uefa Champions League,2022/23,45.0,2.0,0.0,2,2,95.1,,Win
+MS156,2021-05-02,Lionel Messi,Paris Saint-Germain,Atletico  Madrid,Champions League,2020/21,30.0,3.0,0.0,8,3,90.4,8.4,Loss
+MS099,2022-06-07,Lionel Messi,Inter Miami,Real Madrid,Unknown,2021/22,15.0,3.0,2.0,7,7,86.4,9.3,Win
+MS033,2022-05-24,Lionel Messi,Barcelona,Valencia,World Cup,2018/19,90.0,3.0,2.0,7,3,97.9,6.4,Win
+MS027,2024-07-20,Lionel Messi,Inter Miami,Real Madrid,Uefa Champions League,2019/20,60.0,1.0,3.0,7,3,89.2,7.5,Loss
+MS150,2018-09-09,Lionel Messi,Barcelona,Manchester City,Mls,2023,15.0,0.0,2.0,2,1,75.8,7.2,Loss
+MS001,2023-09-11,Messi,Barcelona,Bayern Munich,Uefa Champions League,2024,90.0,0.0,2.0,4,0,95.7,7.0,Loss
+MS095,2022-12-31,Lionel Messi,Barcelona,Real Madrid,Uefa Champions League,2022/23,30.0,1.0,1.0,6,2,85.7,8.6,Loss
+MS023,2021-09-08,Lionel Messi,paris saint-germain,Bayern Munich,Unknown,2021/22,45.0,0.0,1.0,2,1,,9.3,Draw
+MS061,2023-06-11,Lionel Messi,Barcelona,Atletico Madrid,International Friendly,2022/23,60.0,2.0,1.0,7,2,88.2,7.3,Loss
+MS014,,Lionel Messi,Inter Miami,Juventus,Mls,2024,45.0,0.0,1.0,0,0,77.5,8.1,Win
+MS057,2021-01-23,Lionel Messi,Paris Saint-Germain,Orlando City,La Liga,2018/19,45.0,2.0,2.0,4,2,89.7,8.9,Win
+MS036,2024-08-14,Leo Messi,Inter Miami,Atletico Madrid,Mls,2023,15.0,2.0,1.0,2,2,89.0,9.5,Loss
+MS126,2020-01-25,Lionel Messi,Barcelona,Chelsea,La Liga,2019/20,75.0,1.0,0.0,5,4,,9.9,Win
+MS026,2022-08-27,Lionel Messi,Inter Miami,Manchester City,Champions League,2019/20,90.0,0.0,1.0,3,0,82.8,6.8,Win
+MS119,2019-09-10,Lionel Messi,Barcelona,Orlando City,Mls,2018/19,45.0,1.0,1.0,3,2,71.0,9.4,Loss
+MS104,2018-12-10,Lionel Messi,Inter Miami,Juventus,Uefa Champions League,2019/20,60.0,0.0,3.0,1,1,79.5,6.1,Win
+MS016,2022-06-27,Lionel Messi,Barcelona,Orlando City,La Liga,2019/20,75.0,2.0,2.0,6,2,80.0,9.8,Loss
+MS117,,Lionel Messi,Inter Miami,Juventus,La Liga,2021/22,45.0,1.0,1.0,2,1,82.9,8.8,Loss
+MS130,2019-10-19,Lionel Messi,Barcelona,Chelsea,Champions League,2024,15.0,1.0,3.0,2,1,95.7,,Win
+MS066,2020-01-07,Lionel Messi,Barcelona,Manchester City,Mls,2023,,0.0,3.0,0,0,,7.6,Win
+MS037,,Lionel Messi,Inter Miami,Real Madrid,World Cup,2022/23,60.0,0.0,3.0,6,6,91.4,7.1,Draw
+MS144,2020-02-25,Lionel Messi,Barcelona,Orlando City,La Liga,2019/20,,2.0,1.0,2,2,88.1,8.7,Win
+MS007,2020-03-23,Lionel Messi,paris saint-germain,Juventus,La Liga,2022/23,75.0,0.0,1.0,1,1,83.6,9.8,Loss
+MS162,2022-01-31,Lionel Messi,Paris Saint-Germain,Atletico Madrid,Ligue 1,2021/22,120.0,1.0,2.0,7,5,75.6,6.2,Loss
+MS148,2023-07-18,Lionel Messi,Barcelona,Chelsea,Ligue 1,2018/19,75.0,0.0,2.0,1,0,,9.3,Win
+MS058,2023-03-01,Lionel Messi,Inter Miami,Atletico Madrid,Mls,2018/19,30.0,0.0,2.0,5,4,92.3,7.0,Draw
+MS080,2018-08-26,Lionel Messi,Inter Miami,Real Madrid,World Cup,2020/21,15.0,0.0,0.0,7,4,85.5,7.5,Draw
+MS042,2020-12-24,Lionel Messi,Barcelona,Sevilla,La Liga,2019/20,60.0,1.0,1.0,7,7,95.7,6.0,Win
+MS049,2021-10-26,Lionel Messi,Barcelona,Valencia,World Cup,2024,45.0,2.0,3.0,5,2,74.7,8.4,Draw
+MS022,2021-04-10,Lionel Messi,Barcelona,Bayern Munich,International Friendly,2019/20,30.0,1.0,0.0,6,2,,7.4,Loss
+MS188,2023-11-23,Lionel Messi,paris saint-germain,La Galaxy,La Liga,2020/21,90.0,0.0,1.0,2,0,88.8,7.4,Draw
+MS050,2023-03-18,Lionel Messi,paris saint-germain,Orlando City,Mls,2019/20,45.0,1.0,0.0,1,1,90.5,7.2,Win
+MS013,2020-02-26,Leo Messi,Inter Miami,Sevilla,World Cup,2021/22,60.0,1.0,1.0,8,8,85.4,7.8,Draw
+MS174,2020-02-15,Lionel Messi,Barcelona,Valencia,Uefa Champions League,2022/23,75.0,0.0,2.0,5,0,91.4,,Draw
+MS124,2023-11-02,Lionel Messi,Inter Miami,Real Madrid,La Liga,2024,,1.0,0.0,3,1,88.3,9.5,
+MS180,2021-07-02,Lionel Messi,Paris Saint-Germain,Sevilla,World Cup,2020/21,,1.0,1.0,5,3,82.0,6.6,Draw
+MS154,2023-04-15,Lionel Messi,Barcelona,Orlando City,La Liga,2018/19,30.0,1.0,0.0,2,2,79.3,6.4,Win
+MS091,2023-09-21,Lionel Messi,paris saint-germain,Bayern Munich,La Liga,2020/21,15.0,0.0,0.0,0,0,82.9,,Loss
+MS040,2020-11-27,Lionel Messi,Inter Miami,Manchester City,International Friendly,2021/22,90.0,0.0,0.0,4,4,85.7,9.8,Win
+MS092,2021-03-31,Lionel Messi,Barcelona,Atletico Madrid,La Liga,2019/20,15.0,1.0,0.0,7,1,92.4,7.6,Loss
+MS032,2022-11-02,Lionel Messi,Paris Saint-Germain,Atletico Madrid,Mls,2022/23,30.0,3.0,3.0,3,3,87.1,9.8,Win
+MS183,2023-02-04,Lionel Messi,Barcelona,Chelsea,International Friendly,2020/21,60.0,1.0,2.0,8,3,80.1,9.2,Win
+MS041,2018-08-04,Lionel Messi,paris saint-germain,La Galaxy,Mls,2024,90.0,1.0,1.0,5,2,86.4,8.6,Draw
+MS084,2022-09-26,Lionel Messi,paris saint-germain,Bayern Munich,International Friendly,2022/23,90.0,1.0,1.0,3,3,70.0,8.0,Draw
