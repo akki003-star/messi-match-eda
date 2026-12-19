@@ -516,6 +516,10 @@ Possible future improvements include:
 
 https://github.com/akki003-star/messi-match-eda
 
+**streamit link **
+
+messi-match-eda ∙ main ∙ Dashboard/app.py
+
 ---
 
 ## Conclusion
@@ -525,7 +529,6 @@ This project helped me understand the complete process of data cleaning and expl
 I learned how to identify data quality problems, clean inconsistent values, analyze numerical and categorical variables, create visualizations, and interpret data to discover meaningful insights.
 
 This project represents my practical learning journey as an aspiring Data Analyst and Data Scientist.
-streamit link-----
-messi-match-eda ∙ main ∙ Dashboard/app.py
+
 
 **Thank you for visiting my project!**
