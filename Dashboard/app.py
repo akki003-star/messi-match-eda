@@ -97,3 +97,4 @@ plt.close(fig)
 
 st.write("Goals Data Type:", filtered_df["Goals"].dtype)
 st.write("Missing Goals:", int(filtered_df["Goals"].isna().sum()))
+#python -m streamlit run Dashboard/app.py
